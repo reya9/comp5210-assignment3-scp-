@@ -1,0 +1,281 @@
+/* SCP Foundation theme - matches Assignment 1 aesthetic */
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Courier+Prime&display=swap');
+
+* { box-sizing: border-box; }
+
+:root {
+    --primary-color: #3d3c3c;
+    --accent-red: #cc2200;
+    --euclid-yellow: #e8b400;
+    --safe-green: #00aa44;
+}
+
+body {
+    background-color: var(--primary-color) !important;
+    color: #ffffff;
+    font-family: 'Share Tech Mono', monospace !important;
+    line-height: 1.7;
+    padding-bottom: 40px;
+}
+
+.container {
+    max-width: 960px;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #1a1a1a !important;
+    border-bottom: 2px solid var(--accent-red);
+    padding: 15px 20px !important;
+}
+
+.navbar-brand {
+    color: #ffffff !important;
+    font-size: 1.5rem;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.navbar-brand:hover {
+    color: var(--accent-red) !important;
+}
+
+.nav-link {
+    color: #ffffff !important;
+    font-size: 1.05rem;
+    transition: all 0.3s;
+}
+
+.nav-link:hover {
+    color: #38bdf8 !important;
+    text-shadow: 0 0 10px #38bdf8;
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+/* Headings */
+h1 {
+    font-size: 2.5rem;
+    color: #ffffff;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    border-left: 4px solid var(--accent-red);
+    padding-left: 15px;
+    margin: 20px 0;
+}
+
+h2, h3 {
+    color: #ffffff;
+    margin-top: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+h3 {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+h4 {
+    margin-top: 1.5rem;
+    color: var(--accent-red);
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border-left: 2px solid var(--accent-red);
+    padding-left: 10px;
+}
+
+h5 {
+    color: var(--accent-red);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-top: 1rem;
+    font-size: 1.3rem;
+}
+
+/* SCP record display box */
+.p-3.border.shadow.rounded {
+    background-color: #2a2a2a !important;
+    border: 1px solid #555555 !important;
+    color: #ffffff;
+    box-shadow: 0 0 20px rgba(204, 34, 0, 0.2) !important;
+    padding: 25px !important;
+}
+
+/* Object class text - first h4 only */
+.p-3.border.shadow.rounded > h4:first-of-type {
+    color: var(--euclid-yellow);
+    border-left: none;
+    padding-left: 0;
+    font-size: 1.5rem;
+    letter-spacing: 3px;
+}
+/* Form labels */
+label {
+    color: #aaaaaa;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.9rem;
+    margin-top: 10px;
+}
+
+/* Form inputs */
+.form-control {
+    background-color: #1a1a1a !important;
+    border: 1px solid #555555 !important;
+    color: #ffffff !important;
+    font-family: 'Share Tech Mono', monospace !important;
+}
+
+.form-control:focus {
+    background-color: #2a2a2a !important;
+    border-color: var(--accent-red) !important;
+    color: #ffffff !important;
+    box-shadow: 0 0 10px rgba(204, 34, 0, 0.4) !important;
+}
+
+.form-control::placeholder {
+    color: #666666;
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: var(--accent-red) !important;
+    border-color: var(--accent-red) !important;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.btn-primary:hover {
+    background-color: #ff3300 !important;
+    border-color: #ff3300 !important;
+}
+
+.btn-dark {
+    background-color: #1a1a1a !important;
+    border: 1px solid #555555 !important;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.btn-dark:hover {
+    background-color: #38bdf8 !important;
+    border-color: #38bdf8 !important;
+    color: #000000 !important;
+}
+
+.btn-warning {
+    background-color: var(--euclid-yellow) !important;
+    border-color: var(--euclid-yellow) !important;
+    color: #000000 !important;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.btn-danger {
+    background-color: var(--accent-red) !important;
+    border-color: var(--accent-red) !important;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Alert messages */
+.alert {
+    border-radius: 0;
+    border-left: 4px solid;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 0.9rem;
+}
+
+.alert-success {
+    background-color: rgba(0, 170, 68, 0.15) !important;
+    border-color: var(--safe-green) !important;
+    color: #00ff66 !important;
+}
+
+.alert-danger {
+    background-color: rgba(204, 34, 0, 0.15) !important;
+    border-color: var(--accent-red) !important;
+    color: #ff6655 !important;
+}
+
+.alert-primary {
+    background-color: rgba(56, 189, 248, 0.15) !important;
+    border-color: #38bdf8 !important;
+    color: #38bdf8 !important;
+}
+
+/* SCP image */
+.img-fluid {
+    max-width: 500px;
+    border: 2px solid #555555;
+    border-radius: 4px;
+    margin: 15px 0;
+}
+
+/* Redacted text - black on black, click to reveal */
+.redacted {
+    background-color: #000000;
+    color: #000000;
+    padding: 0 4px;
+    cursor: pointer;
+}
+
+/* Classified report style box */
+.classified-report {
+    font-family: 'Courier Prime', monospace !important;
+    background-color: #1a1a1a !important;
+    border-left: 3px solid #ffffff !important;
+    padding: 10px 15px !important;
+    color: #cccccc !important;
+    margin: 10px 0 !important;
+    display: block !important;
+}
+
+
+/* Dates highlighted in red */
+.date {
+    color: var(--accent-red);
+    font-weight: bold;
+}
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start !important;
+    }
+
+    .navbar-nav {
+        flex-wrap: wrap;
+        gap: 0.5rem !important;
+        margin-left: 0 !important;
+    }
+
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    .img-fluid {
+        max-width: 100%;
+    }
+    
+    .p-3.border.shadow.rounded {
+        padding: 15px !important;
+    }
+}
+
+.log-box {
+    background-color: #0d0d0d !important;
+    border: 2px solid #cc2200 !important;
+    border-radius: 4px;
+    padding: 20px 25px;
+    margin: 20px 0;
+    display: block;
+}
+
+strong {
+    color: #ffffff;
+    font-weight: bold;
+}
